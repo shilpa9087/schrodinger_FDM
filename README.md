@@ -52,7 +52,7 @@ E_n = \left(n + \frac{1}{2} \right) \hbar \omega, \quad \omega = \sqrt{\frac{k}{
 
 ---
 
-## 📊 Results
+## Results
 
 - Numerical solutions show very low RMSE for Infinite Well.
 - Moderate RMSE for Harmonic Oscillator.
@@ -60,7 +60,7 @@ E_n = \left(n + \frac{1}{2} \right) \hbar \omega, \quad \omega = \sqrt{\frac{k}{
 
 ---
 
-## 📁 Data Export
+## Data Export
 
 Each potential's dataset is saved in CSV:
 - `infinite_well_schrodinger_data.csv`
@@ -75,13 +75,13 @@ Each file includes:
 
 ---
 
-## 📈 Next Step: Streamlit Dashboard
+## Next Step: Streamlit Dashboard
 
 To visualize these results interactively.
 
 ---
 
-## 🚀 How to Run
+## How to Run
 
 ```bash
 git clone <your-repo>
